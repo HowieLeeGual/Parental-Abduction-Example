@@ -52,46 +52,44 @@ For a California judge to issue an arrest warrant in a parental abduction case, 
 ---
 
 START: Child Taken/Withheld
-        │
-        ├── Step 1: Is there a valid custody order?
-        │       │
-        │       ├── YES → Go to Step 2
-        │       └── NO  → Does one parent have lawful custody by default (e.g., primary caregiver)?
-        │                 │
-        │                 ├── YES → Go to Step 2
-        │                 └── NO  → Criminal liability less clear → Refer to Family Court for custody determination
-        │
-        ├── Step 2: Who took the child?
-        │       │
-        │       ├── Non-parent / No custody rights → Potential PC 278 violation
-        │       └── Parent with custody/visitation rights → Potential PC 278.5 violation
-        │
-        ├── Step 3: Was the act malicious?
-        │       │
-        │       ├── YES → Intent to conceal or deprive established → Go to Step 4
-        │       └── NO  → No criminal liability (mistake, emergency, consent, etc.)
-        │
-        ├── Step 4: Evidence Collection (Probable Cause)
-        │       │
-        │       ├── Custody order / parenting plan
-        │       ├── Witness statements
-        │       ├── Travel/communication records
-        │       ├── Proof of concealment (refusal to disclose location, false info, etc.)
-        │       └── Statements showing intent to deprive custody/visitation
-        │
-        ├── Step 5: Probable Cause Determination
-        │       │
-        │       ├── Sufficient evidence → Law enforcement/DA submits affidavit to judge
-        │       └── Insufficient evidence → Continue investigation / seek family court remedies
-        │
-        ├── Step 6: Judicial Review
-        │       │
-        │       ├── Judge finds probable cause → Arrest Warrant Issued
-        │       └── Judge does not find probable cause → No warrant; case may remain civil/family law
-        │
-        └── END: Arrest Warrant Issued (if criteria met)
-
-Perfect — let’s build this out in a **technician-style decision tree** so it mirrors the way you’d structure a device unlock or workflow SOP. This will give legal assistants, investigators, or child welfare professionals a **clear branching logic** from the initial event (“child taken”) through to the issuance of an arrest warrant.
+│
+├── Step 1: Is there a valid custody order?
+│       │
+│       ├── YES → Go to Step 2
+│       └── NO  → Does one parent have lawful custody by default (e.g., primary caregiver)?
+│                 │
+│                 ├── YES → Go to Step 2
+│                 └── NO  → Criminal liability less clear → Refer to Family Court for custody determination
+│
+├── Step 2: Who took the child?
+│       │
+│       ├── Non-parent / No custody rights → Potential PC 278 violation
+│       └── Parent with custody/visitation rights → Potential PC 278.5 violation
+│
+├── Step 3: Was the act malicious?
+│       │
+│       ├── YES → Intent to conceal or deprive established → Go to Step 4
+│       └── NO  → No criminal liability (mistake, emergency, consent, etc.)
+│
+├── Step 4: Evidence Collection (Probable Cause)
+│       │
+│       ├── Custody order / parenting plan
+│       ├── Witness statements
+│       ├── Travel/communication records
+│       ├── Proof of concealment (refusal to disclose location, false info, etc.)
+│       └── Statements showing intent to deprive custody/visitation
+│
+├── Step 5: Probable Cause Determination
+│       │
+│       ├── Sufficient evidence → Law enforcement/DA submits affidavit to judge
+│       └── Insufficient evidence → Continue investigation / seek family court remedies
+│
+├── Step 6: Judicial Review
+│       │
+│       ├── Judge finds probable cause → Arrest Warrant Issued
+│       └── Judge does not find probable cause → No warrant; case may remain civil/family law
+│
+└── END: Arrest Warrant Issued (if criteria met)
 
 ---
 
